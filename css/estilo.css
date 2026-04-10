@@ -1,0 +1,31 @@
+/* Fondo */
+body {
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    font-family: Arial;
+}
+
+/* Clase 1: título (con caja) */
+.mi-titulo {
+    text-align: center;
+    color: white;
+    background-color: #0684b2;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Clase 2: texto (con caja) */
+.mi-texto {
+    font-size: 18px;
+    color: black;
+    background-color: #d4d1d5;
+    padding: 8px;
+    border-radius: 14px;
+}
+
+/* Clase 3: caja principal */
+.mi-caja {
+    background-color: #17a2b8;
+    padding: 20px;
+    border-radius: 15px;
+}

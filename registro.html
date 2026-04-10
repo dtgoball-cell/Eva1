@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a class="nav-link text-white" href="index.html">Inicio</a>
+            <a class="nav-link text-white" href="servicios.html">Servicios</a>
+            <a class="nav-link text-white" href="registro.html">Registro</a>
+            <a class="nav-link text-white" href="contacto.html">Contacto</a>
+        </div>
+    </nav>
+
+    <div class="container mt-4 mi-caja">
+
+        <h2 class="mi-titulo">Registro</h2>
+        
+        <p class="mi-texto">Completa tus datos para registrarte.</p>
+
+        <form>
+
+            <input type="text" class="form-control mb-2" placeholder="Nombre" required>
+            <input type="email" class="form-control mb-2" placeholder="Correo" required>
+            <input type="number" class="form-control mb-2" placeholder="Edad" required>
+            <input type="tel" class="form-control mb-2" placeholder="Teléfono" required>
+            <input type="date" class="form-control mb-2" required>
+            <input type="password" class="form-control mb-2" placeholder="Contraseña" required>
+
+            <select class="form-control mb-2" required>
+                <option value="">Nivel</option>
+                <option>Principiante</option>
+                <option>Avanzado</option>
+            </select>
+
+            <button type="submit" class="btn btn-primary w-100">Enviar</button>
+
+        </form>
+
+    </div>
+
+    <div class="bg-dark text-white text-center p-3 mt-4">
+        <p>Diego Garay | <a href="https://github.com/dtgoball-cell" class="text-white">GitHub</a></p>
+    </div>
+
+
+</body>
+
+</html>
